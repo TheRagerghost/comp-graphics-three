@@ -14,10 +14,12 @@
     "@iconify-json/lucide": "^1.2.82",
     "@iconify-json/simple-icons": "^1.2.63",
     "@nuxt/ui": "^4.3.0",
-    "nuxt": "^4.2.2"
+    "nuxt": "^4.2.2",
+    "three": "^0.182.0"
   },
   "devDependencies": {
     "@nuxt/eslint": "^1.12.1",
+    "@types/three": "^0.182.0",
     "eslint": "^9.39.2",
     "typescript": "^5.9.3",
     "vue-tsc": "^3.2.1"

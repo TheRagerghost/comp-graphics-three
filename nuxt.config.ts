@@ -1,31 +1,37 @@
+import { prerenderRoutes } from "nuxt/app";
+
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
-
   ssr: false,
-  
-  modules: [
-    '@nuxt/eslint',
-    '@nuxt/ui'
-  ],
 
-  devtools: {
-    enabled: true
+  $production: {
+    app: {
+      baseURL: "/comp-graphics-three/",
+    },
+
+    nitro: {
+      preset: "github-pages",
+    },
   },
 
-  css: ['~/assets/css/main.css'],
-
-  nitro: {
-    preset: 'github-pages'
+  $development: {
+    devtools: {
+      enabled: true,
+    },
   },
 
-  compatibilityDate: '2025-01-15',
+  modules: ["@nuxt/eslint", "@nuxt/ui"],
+
+  css: ["~/assets/css/main.css"],
+
+  compatibilityDate: "2025-01-15",
 
   eslint: {
     config: {
       stylistic: {
-        commaDangle: 'never',
-        braceStyle: '1tbs'
-      }
-    }
-  }
-})
+        commaDangle: "never",
+        braceStyle: "1tbs",
+      },
+    },
+  },
+});
