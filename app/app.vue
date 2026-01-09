@@ -27,10 +27,10 @@ useHead({
           <NuxtLink to="/part-2">
             <h1 class="text-l hover:text-primary">PART 2</h1>
           </NuxtLink>
-          <!-- <NuxtLink to="/">
+          <NuxtLink to="/part-3">
             <h1 class="text-l hover:text-primary">PART 3</h1>
           </NuxtLink>
-          <NuxtLink to="/">
+          <!-- <NuxtLink to="/">
             <h1 class="text-l hover:text-primary">PART 4</h1>
           </NuxtLink> -->
         </div>
